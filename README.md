@@ -1,6 +1,10 @@
 # SLAYwrapped
 
-Telegram for support: https://t.me/wewwajai
+Support: [Telegram](https://t.me/wewwajai) · [Discord](https://discord.com/users/358650648994250763)
+
+Also for Tavo AI: [SLAYwrapped on Tavo Hub](https://hub.tavoai.dev/plugins/package/wewwa.slaywrapped).
+
+On Lumiverse? There is a port by [Decayintime](https://github.com/decayintime): [SLAYwrapped for Lumiverse](https://github.com/decayintime/SLAYwrapped-Lumi).
 
 **English** · [Русский](#русский)
 
@@ -152,7 +156,11 @@ Made by wewwa ([@wewwajai](https://t.me/wewwajai)) with Claude.
 
 # SLAYwrapped
 
-Поддержка в Telegram: https://t.me/wewwajai
+Поддержка: [Telegram](https://t.me/wewwajai) · [Discord](https://discord.com/users/358650648994250763)
+
+Есть и версия для Tavo AI: [SLAYwrapped на Tavo Hub](https://hub.tavoai.dev/plugins/package/wewwa.slaywrapped).
+
+Сидишь в Lumiverse? Есть порт от [Decayintime](https://github.com/decayintime): [SLAYwrapped for Lumiverse](https://github.com/decayintime/SLAYwrapped-Lumi).
 
 [English](#slaywrapped) · **Русский**
 
